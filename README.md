@@ -31,12 +31,6 @@ they are located, and how they can be reached is therefore a crucial decision cr
 
 ## Run Locally
 
-Clone the project
-
-```bash
-  git clone https://github.com/eshansaif/edu-map-chemnitz
-```
-
 Go to the project directory
 
 ```bash
@@ -56,17 +50,8 @@ Start the server
 ```
 
 
-## Used By
-
-This project is used by the following companies:
-
-- German Cliet
-
-
-
 ## Support
 
-For support, email eshansaif1234@gmail.com.
 ## Screenshots
 
 Home page![App Screenshot](https://i.ibb.co/FHwhphp/chemnitz-map-home.png)
